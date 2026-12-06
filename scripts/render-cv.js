@@ -85,7 +85,7 @@
     return list;
   };
 
-  const renderExperience = (experience, achievementRange) => {
+  const renderExperience = (experience) => {
     const fragment = document.createDocumentFragment();
     fragment.append(element("h3", "company", experience.company));
 
@@ -99,29 +99,12 @@
       role.append(element("p", "description", experience.summary));
     }
 
-    const achievements = achievementRange
-      ? experience.achievements.slice(...achievementRange)
-      : experience.achievements;
-
-    if (achievements.length) {
-      role.append(renderAchievements(achievements));
+    if (experience.achievements.length) {
+      role.append(renderAchievements(experience.achievements));
     }
 
     fragment.append(role);
     return fragment;
-  };
-
-  const renderExperienceContinuation = (experience, startIndex) => {
-    const role = element("section", "role continuation");
-    role.append(
-      element(
-        "h2",
-        "visually-hidden",
-        `${experience.company} experience continued`,
-      ),
-    );
-    role.append(renderAchievements(experience.achievements.slice(startIndex)));
-    return role;
   };
 
   const renderCertificates = () => {
@@ -149,8 +132,12 @@
       item.append(
         element("h3", "position", education.degree),
         element("span", "duration", education.duration),
-        element("span", "description", education.description),
       );
+
+      if (education.description) {
+        item.append(element("span", "description", education.description));
+      }
+
       section.append(item);
     });
 
@@ -195,9 +182,10 @@
   pageOneExperience.append(element("h2", "title", "EXPERIENCE"));
   pageOneExperience.append(renderExperience(data.experience[0]));
   pageOneExperience.append(renderExperience(data.experience[1]));
-  pageOneExperience.append(renderExperience(data.experience[2], [0, 2]));
 
   const pageTwoSidebar = [
+    renderListSection("AI QUALITY", data.skills.aiQuality),
+    divider(),
     renderListSection("KNOWLEDGE", data.skills.knowledge),
     divider(),
     renderLanguages(),
@@ -206,7 +194,7 @@
   root.append(
     createPage(1, pageOneSidebar, [pageOneExperience]),
     createPage(2, pageTwoSidebar, [
-      renderExperienceContinuation(data.experience[2], 2),
+      renderExperience(data.experience[2]),
       renderCertificates(),
       renderEducation(),
     ]),

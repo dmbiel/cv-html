@@ -38,7 +38,7 @@ window.CV_DATA = {
     qa: [
       "Playwright",
       "TypeScript / JavaScript",
-      "BDD",
+      "C#",
       "ReqnRoll / SpecFlow",
       "k6",
       "API Testing",
@@ -53,9 +53,16 @@ window.CV_DATA = {
       "Azure DevOps",
     ],
     knowledge: [
-      "Microservices & SOAP",
-      "BDD",
-      "REST API design",
+      "C# / .NET microservices",
+      "REST & SOAP APIs",
+      "Content-processing systems",
+    ],
+    aiQuality: [
+      "1.5 years of hands-on practice",
+      "LLM & RAG testing",
+      "OpenAI / Azure OpenAI APIs",
+      "AI agents & tool calling",
+      "Retrieval & output validation",
     ],
   },
   languages: [
@@ -70,9 +77,11 @@ window.CV_DATA = {
       position: "Lead Quality Assurance Engineer",
       duration: "2021-10 - Present",
       summary:
-        "Lead quality assurance for a cloud-native product built on .NET microservices running on AWS and Kubernetes, with three client applications and multiple cloud integrations.",
+        "Lead quality engineering for a cloud-native content-processing platform built with C#/.NET microservices on AWS and Kubernetes, three client applications, and cloud integrations.",
       achievements: [
-        "Lead and maintain the delivery pipeline, including test automation frameworks, build and test environments, and security controls.",
+        "Design and maintain C# BDD automation with ReqnRoll/SpecFlow and Playwright-based UI/API coverage for end-to-end workflows across .NET services and client applications.",
+        "Validate document ingestion, chunking, metadata, storage and retrieval, embeddings, and AI outputs for RAG-ready use cases, using AI-assisted engineering for the last 1.5 years.",
+        "Maintain CI/CD quality gates, test environments, security controls, and k6 performance tests within the delivery pipeline.",
       ],
     },
     {
@@ -80,11 +89,11 @@ window.CV_DATA = {
       position: "Test Analyst",
       duration: "2018-06 - 2021-11",
       summary:
-        "Contributed to an in-house application built with containerized .NET microservices and an Angular front end, deployed to Kubernetes with cloud integrations. Supported CI/CD configuration.",
+        "Tested an enterprise application built with containerized C#/.NET microservices, an Angular front end, Kubernetes, and cloud integrations; supported CI/CD configuration.",
       achievements: [
-        "Defined the testing scope for each release and delivery.",
-        "Applied appropriate quality measurements and metrics across the product and testing team.",
-        "Planned, deployed, and managed testing activities for each engagement.",
+        "Developed and maintained C# BDD automation with SpecFlow for API, integration, and end-to-end workflows across .NET services.",
+        "Validated REST/SOAP APIs, service integrations, data flows, and Angular UI behavior in containerized test environments.",
+        "Defined release test scope and quality metrics, and managed testing activities for each delivery.",
       ],
     },
     {
@@ -92,14 +101,9 @@ window.CV_DATA = {
       position: "Test Engineer",
       duration: "2016-01 - 2018-05",
       achievements: [
-        "Planned and implemented test strategies for web and mobile applications.",
-        "Developed functional and non-functional testing methodologies.",
-        "Monitored test execution and completeness to maintain software quality.",
-        "Developed test cases aligned with application functionality.",
-        "Researched assigned tools and topics and documented the findings.",
-        "Participated in client calls supporting project managers and sales representatives.",
-        "Participated in training, webinars, and technology demonstrations relevant to projects.",
-        "Created and configured testing tools.",
+        "Planned and executed test strategies for web and mobile applications, covering functional and non-functional testing.",
+        "Designed test cases, monitored execution and coverage, and documented findings.",
+        "Created and configured test tools; supported client discussions, sales demonstrations, and technical training.",
       ],
     },
   ],
@@ -117,15 +121,11 @@ window.CV_DATA = {
     {
       degree: "Master of Economics, International Trade",
       duration: "2011-2013, Vistula University",
-      description:
-        "Thesis: Franchising as a way to start and develop a business in Poland",
     },
     {
       degree:
         "Bachelor of Management, Management of International Activity",
       duration: "2007-2011, Zaporizhzhya National University in Ukraine",
-      description:
-        "Thesis: Gamification in management in modern-day Ukraine: opportunities and barriers",
     },
   ],
   consent:
